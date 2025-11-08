@@ -6,6 +6,7 @@
     <title>Сборка компьютера</title>
     <link rel="stylesheet" href="css/normalaize.css">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
     <header class="header">
@@ -19,7 +20,7 @@
                     <a href="#">Процесс работы</a>
                     <a href="#">Команда</a>
                 </nav>
-                <button type="button" class="button header__button">Оставить заявку</button>
+                <button type="button" class="button header__button modal__button">Оставить заявку</button>
             </div>
         </div>
     </header>
@@ -49,7 +50,7 @@
                         <div class="timer__text">Секунд</div>
                     </div>
                 </div>
-                <button class="button main-dispaly__button">Оставить заявку</button>
+                <button class="button main-dispaly__button modal__button">Оставить заявку</button>
             </div>
             <div class="main-display_bg">
                 <img src="img/main-screen__bgc.jpg" alt="">
@@ -161,7 +162,7 @@
                 <div class="assembly__wrap block__center">
                     <h2 class="assembly__header">Закажите свою уникальную сборку</h2>
                     <div class="assambly__description">Мы свяжемся с вами, чтобы уточнить детали заказа</div>
-                    <button class="button assembly__button">Оставить заявку</button>
+                    <button class="button assembly__button modal__button">Оставить заявку</button>
                     <div class="assambly__socials">
                         <div class="assambly__itemm">
                             <img src="img/vk.svg" alt="">
@@ -179,6 +180,38 @@
                 </div>
             </div>
         </section>
+
+        <form action="#" class="modal block__center">
+            <div class="modal__inner">
+                <div class="modal__close">
+                    <img src="./img/cross.svg" alt="">
+                </div>
+                <h3 class="modal__header">Заявка на сборку ПК</h3>
+                <div class="modal__subheader">
+                    Мы свяжемся с вами, чтобы обсудить детали заказа
+                </div>
+                <div class="modal__elements">
+        
+                    <div class="modal__item">
+                        <input type="text" class="modal__input" placeholder="Как вас зовут">
+                    </div>
+        
+                    <div class="modal__item">
+                        <input type="tel" class="modal__input" placeholder="Номер телефона">
+                    </div>
+        
+                    <div class="modal__item">
+                        <input type="email" class="modal__input" placeholder="E-mail">
+                    </div>
+
+                </div>
+                <button type="submit" class="button  main-dispaly__button">
+                    Отправить
+                </button>
+            </div>
+        </form>
+
+
     </main>
     
 </body>
