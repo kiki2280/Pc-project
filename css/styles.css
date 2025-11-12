@@ -480,3 +480,16 @@ h6 {
     overflow: hidden;
     height: 100%;
 }
+
+.inner-chart {
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 6rem;
+}
+
+.btn-Update {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem auto 0 auto;
+}
